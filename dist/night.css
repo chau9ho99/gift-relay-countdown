@@ -1,0 +1,19 @@
+:root{--paper:#101c35;--ink:#fff6df;--muted:#ced4e2;--line:#ffffff36;--green:#ffcb7a;--red:#ff9079}
+body{background:radial-gradient(ellipse at 50% 37%,#27395a,#101b34 62%,#0b1428);font-family:"PingFang HK",sans-serif}
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+main{position:relative;max-width:540px;padding-top:20px}
+.brand,.round,.link{color:#ffe0a2}.brand small{font-size:12px}
+header{padding-bottom:15px}.round{margin-top:16px}.progress{max-width:60%;justify-content:flex-end}.dot{width:11px;background:#ffffff38}.dot.active{box-shadow:0 0 10px coral}
+.stage{min-height:0;padding:15px 0 20px}.art{height:clamp(185px,32svh,280px);margin:0;transform:none}
+.halo{top:50%;transform:translateY(-50%);background:repeating-conic-gradient(#ffce78aa 0 1deg,transparent 1deg 6deg);border:1px solid #fbd89677;box-shadow:0 0 60px #f9a84627;animation:none!important;width:min(225px,27svh);height:auto;aspect-ratio:1}
+.halo:after{width:86%;height:86%;background:radial-gradient(circle at 40% 40%,#fff3cb,#ecb865);border:none}
+.gift{filter:drop-shadow(5px 12px 8px #28040045)}.gift-body{background:repeating-linear-gradient(45deg,#c53932 0 8px,#d34235 8px 12px)}.lid{background:#ec5544}.seal{background:#bc372d;border:3px double #ffd594;color:#ffe4aa}.spark{color:#ffdc8a;text-shadow:0 0 9px orange}
+.status{color:#ffcf81;letter-spacing:.18em}.stage h1{font-size:clamp(28px,7vw,40px)}.stage p{margin-top:9px}.visualizer{margin-top:10px}
+.primary,.playing .primary{background:#da4839;box-shadow:0 4px #992c2a,0 0 24px #f35a3922;border:1px solid #ff9575;border-radius:50px;color:white}
+.primary:disabled{opacity:1}.settings{margin-top:12px;padding-top:12px}.footer{margin-top:10px}.hint:empty{display:none}
+dialog{background:#162643}dialog .link{display:block;margin:14px auto 0}#list{overflow-wrap:anywhere;max-height:28svh;overflow:auto}
+#number{display:none}.counting .art{display:none}.counting #number{display:grid;place-items:center;height:clamp(185px,32svh,280px);font:bold min(27svh,52vw) Georgia;color:#fff4cf;text-shadow:0 0 15px #ffb440,0 0 65px #ff7324}
+.counting #number span{animation:arrival 1s ease-out both}
+@keyframes arrival{0%{transform:translateX(-35vw) scale(.28);opacity:0}24%{transform:scale(1.12);opacity:1}54%,80%{transform:scale(1)}100%{transform:scale(1.24);opacity:.2}}
+@media(prefers-reduced-motion:reduce){.counting #number span{animation:none}}
+@media(max-height:740px){.stage{padding:8px 0}.art,.counting #number{height:165px}.art{scale:.82}.visualizer{display:none}.stage p{line-height:1.45}.settings{margin-top:8px}.round{margin-top:10px}.footer{margin:3px 0}.primary{min-height:50px;padding:12px}}
